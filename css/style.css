@@ -294,3 +294,18 @@ h1{align-items:center}
 [data-motion=off] .swoosh path{stroke-dashoffset:0}
 [data-motion=off] #petals{display:none}
 .motion-btn{font:inherit;font-size:.8rem;color:var(--accent);background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:.3rem .9rem;cursor:pointer}
+
+/* Books and future mood board */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));justify-content:center;gap:1rem;max-width:1120px;margin-inline:auto}
+.book-card{overflow:hidden;padding:.55rem;text-align:center;width:100%;transition:transform .35s;min-width:0}
+.book-card:hover,.future-card:hover{transform:translateY(-5px)}
+.book-card img{display:block;width:100%;height:225px;aspect-ratio:2/3;object-fit:contain;border-radius:14px}
+.book-card figcaption{display:flex;flex-direction:column;justify-content:flex-start;gap:.25rem;font-family:var(--head);font-size:1.05rem;color:var(--accent);padding:.55rem .2rem .25rem;min-height:4.2rem}
+.book-card small{font-size:.78rem;color:var(--ink-soft);line-height:1.35}
+.book-title{line-height:1.35}
+.future-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;max-width:1000px;margin-inline:auto}
+.future-card{overflow:hidden;padding:.65rem;transition:transform .35s}
+.future-card img{width:100%;height:230px;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.future-card figcaption{text-align:center;font-family:var(--head);font-style:italic;color:var(--ink-soft);padding:.7rem .3rem .3rem}
+@media(min-width:700px){.future-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:420px){.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.book-card{padding:.45rem}.book-card img{height:220px}.future-card img{height:auto;aspect-ratio:4/3}}
