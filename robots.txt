@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /assets/images/books/
+Disallow: /assets/images/future/
 Sitemap: https://sama-3tef.github.io/sitemap.xml
