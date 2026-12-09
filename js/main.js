@@ -68,4 +68,43 @@
  mb.addEventListener('click',function(){var off=!still();if(off)root.dataset.motion='off';else delete root.dataset.motion;
   try{localStorage.setItem('motion',off?'off':'on')}catch(e){}if(!off)petals();mlabel()});
  $('#year').textContent=new Date().getFullYear();
+ /* ---- Books: a cover opens a reader view (or its PDF when data-pdf is set) ---- */
+ (function(){
+  var v=d.getElementById('book-viewer');if(!v)return;
+  var panel=v.querySelector('.bv-panel'),im=v.querySelector('#bv-img'),
+      tEl=v.querySelector('.bv-title'),aEl=v.querySelector('.bv-author'),nEl=v.querySelector('.bv-note'),
+      back=null,openNow=false;
+  function put(el,val){if(!el)return;el.textContent=val||'';el.hidden=!val}
+  function keys(e){
+   if(e.key==='Escape'){e.preventDefault();shut();return}
+   if(e.key!=='Tab')return;
+   var f=panel.querySelectorAll('button,[href],[tabindex]:not([tabindex="-1"])');
+   if(!f.length)return;
+   var first=f[0],last=f[f.length-1];
+   if(e.shiftKey&&d.activeElement===first){e.preventDefault();last.focus()}
+   else if(!e.shiftKey&&d.activeElement===last){e.preventDefault();first.focus()}
+  }
+  function shut(){
+   if(!openNow)return;openNow=false;v.hidden=true;d.body.classList.remove('no-scroll');d.removeEventListener('keydown',keys);
+   if(back&&back.focus)back.focus();
+  }
+  function open(card){
+   var pdf=(card.getAttribute('data-pdf')||'').trim(),img=card.querySelector('img');
+   if(pdf){window.open(pdf,'_blank','noopener');return}
+   back=card;openNow=true;
+   if(img){im.src=img.currentSrc||img.src;im.alt='غلاف '+(card.getAttribute('data-title')||'')}
+   put(tEl,card.getAttribute('data-title'));
+   put(aEl,card.getAttribute('data-author'));
+   put(nEl,card.getAttribute('data-note'));
+   v.hidden=false;d.body.classList.add('no-scroll');panel.scrollTop=0;
+   var c=v.querySelector('.bv-close');if(c)c.focus();
+   d.addEventListener('keydown',keys);
+  }
+  d.querySelectorAll('.book-open').forEach(function(card){
+   card.addEventListener('click',function(e){e.preventDefault();open(card)});
+  });
+  v.addEventListener('click',function(e){if(e.target.closest('[data-close]'))shut()});
+  im.addEventListener('error',function(){im.style.visibility='hidden'});
+  im.addEventListener('load',function(){im.style.visibility='visible'});
+ })();
 })();
