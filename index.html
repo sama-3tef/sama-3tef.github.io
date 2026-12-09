@@ -130,19 +130,87 @@
 
 <section id="books" class="container section">
  <header class="head reveal"><p class="label">Stories I love</p><h2>Books that stay <em>with me</em></h2><div class="divider" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M12 3c1.5 3 1.5 5 0 6-1.5-1-1.5-3 0-6zm0 12c1.5 1 1.5 3 0 6-1.5-3-1.5-5 0-6zM3 12c3-1.5 5-1.5 6 0-1 1.5-3 1.5-6 0zm12 0c1-1.5 3-1.5 6 0-3 1.5-5 1.5-6 0z" fill="currentColor"/></svg><i></i></div></header>
- <div class="book-grid">
-  <figure class="book-card glass reveal"><img src="assets/images/books/7-noah-alfi.jpg" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">قضية ست الحسن</span><small>ميرنا المهدي</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/3-noah-2.jpg" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">قضية لوز مر</span><small>ميرنا المهدي</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/2-noah-3.webp" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">قضية عنب الثعلب</span><small>ميرنا المهدي</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/4-noah-4.webp" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">قضية ذيل القط</span><small>ميرنا المهدي</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/5-noah-5.jpg" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">قضية مخالب القط</span><small>ميرنا المهدي</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/6-noah-6.webp" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">قضية السنوات السبع</span><small>ميرنا المهدي</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/1-fear.webp" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">خوف</span><small>أسامة المسلم</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/9-ababil.jpg" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">أبابيل</span><small>أحمد آل حمدان</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/10-ard-zikola.jpg" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">أرض زيكولا</span><small>عمرو عبد الحميد</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/11-zikola-2.jpg" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">أماريتا</span><small>عمرو عبد الحميد</small></figcaption></figure>
-  <figure class="book-card glass reveal"><img src="assets/images/books/12-zikola-3.jpg" alt="" loading="lazy"><figcaption lang="ar" dir="rtl"><span class="book-title">وادي الذئاب المنسية</span><small>عمرو عبد الحميد</small></figcaption></figure>
- </div>
+  <!-- Every cover opens a reader view. To attach a real PDF to a book, put its
+       path in data-pdf="assets/books/name.pdf" — that book then opens the PDF. -->
+  <div class="book-grid">
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="قضية ست الحسن" data-author="ميرنا المهدي" data-note="أول تحقيقات نوح الألفي: جريمة وغموض." data-pdf="" aria-label="افتحي كتاب قضية ست الحسن، ميرنا المهدي">
+    <img src="assets/images/books/7-noah-alfi.jpg" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">قضية ست الحسن</span><small>ميرنا المهدي</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="قضية لوز مر" data-author="ميرنا المهدي" data-note="الجزء الثاني من تحقيقات نوح الألفي." data-pdf="" aria-label="افتحي كتاب قضية لوز مر، ميرنا المهدي">
+    <img src="assets/images/books/3-noah-2.jpg" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">قضية لوز مر</span><small>ميرنا المهدي</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="قضية عنب الثعلب" data-author="ميرنا المهدي" data-note="الجزء الثالث من تحقيقات نوح الألفي." data-pdf="" aria-label="افتحي كتاب قضية عنب الثعلب، ميرنا المهدي">
+    <img src="assets/images/books/2-noah-3.webp" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">قضية عنب الثعلب</span><small>ميرنا المهدي</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="قضية ذيل القط" data-author="ميرنا المهدي" data-note="الجزء الرابع من تحقيقات نوح الألفي." data-pdf="" aria-label="افتحي كتاب قضية ذيل القط، ميرنا المهدي">
+    <img src="assets/images/books/4-noah-4.webp" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">قضية ذيل القط</span><small>ميرنا المهدي</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="قضية مخالب القط" data-author="ميرنا المهدي" data-note="الجزء الخامس من تحقيقات نوح الألفي." data-pdf="" aria-label="افتحي كتاب قضية مخالب القط، ميرنا المهدي">
+    <img src="assets/images/books/5-noah-5.jpg" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">قضية مخالب القط</span><small>ميرنا المهدي</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="قضية السنوات السبع" data-author="ميرنا المهدي" data-note="الجزء السادس من تحقيقات نوح الألفي." data-pdf="" aria-label="افتحي كتاب قضية السنوات السبع، ميرنا المهدي">
+    <img src="assets/images/books/6-noah-6.webp" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">قضية السنوات السبع</span><small>ميرنا المهدي</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="خوف" data-author="أسامة المسلم" data-note="رواية عن عالم الجن، أول أجزاء سلسلة خوف." data-pdf="" aria-label="افتحي كتاب خوف، أسامة المسلم">
+    <img src="assets/images/books/1-fear.webp" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">خوف</span><small>أسامة المسلم</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="أبابيل" data-author="أحمد آل حمدان" data-note="حكاية حب بين جنية وإنسان بين قبائل الجن." data-pdf="" aria-label="افتحي كتاب أبابيل، أحمد آل حمدان">
+    <img src="assets/images/books/9-ababil.jpg" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">أبابيل</span><small>أحمد آل حمدان</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="أرض زيكولا" data-author="عمرو عبد الحميد" data-note="الجزء الأول — عالم الذكاء فيه هو العملة." data-pdf="" aria-label="افتحي كتاب أرض زيكولا، عمرو عبد الحميد">
+    <img src="assets/images/books/10-ard-zikola.jpg" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">أرض زيكولا</span><small>عمرو عبد الحميد</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="أماريتا" data-author="عمرو عبد الحميد" data-note="الجزء الثاني من ثلاثية أرض زيكولا." data-pdf="" aria-label="افتحي كتاب أماريتا، عمرو عبد الحميد">
+    <img src="assets/images/books/11-zikola-2.jpg" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">أماريتا</span><small>عمرو عبد الحميد</small></span>
+   </button>
+  </article>
+  <article class="book-card glass reveal">
+   <button class="book-open" type="button" data-title="وادي الذئاب المنسية" data-author="عمرو عبد الحميد" data-note="الجزء الثالث والأخير من الثلاثية." data-pdf="" aria-label="افتحي كتاب وادي الذئاب المنسية، عمرو عبد الحميد">
+    <img src="assets/images/books/12-zikola-3.jpg" alt="" loading="lazy">
+    <span class="book-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.2C10.2 4.6 7.4 4.2 4.2 4.6v13.6c3.2-.4 6 .1 7.8 1.6 1.8-1.5 4.6-2 7.8-1.6V4.6c-3.2-.4-6 0-7.8 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2v13.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <span class="book-meta" lang="ar" dir="rtl"><span class="book-title">وادي الذئاب المنسية</span><small>عمرو عبد الحميد</small></span>
+   </button>
+  </article>
+  </div>
 </section>
 
 <section id="future" class="container section">
@@ -188,6 +256,21 @@
  </div>
 </footer>
 <button id="top-btn" class="icon-btn to-top glass" aria-label="Back to top" hidden><svg viewBox="0 0 24 24"><path d="M6 14l6-6 6 6"/></svg></button>
+<!-- Book reader view: filled in by js/main.js when a cover is opened -->
+<div class="book-viewer" id="book-viewer" role="dialog" aria-modal="true" aria-labelledby="bv-title" hidden>
+ <div class="bv-backdrop" data-close></div>
+ <div class="bv-panel">
+  <button class="bv-close" type="button" aria-label="اقفلي" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <div class="bv-media"><img id="bv-img" alt="" decoding="async"></div>
+  <div class="bv-text" lang="ar" dir="rtl">
+   <p class="bv-label">من كتبي</p>
+   <h3 class="bv-title" id="bv-title"></h3>
+   <p class="bv-author"></p>
+   <div class="bv-div" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M12 3c1.5 3 1.5 5 0 6-1.5-1-1.5-3 0-6zm0 12c1.5 1 1.5 3 0 6-1.5-3-1.5-5 0-6zM3 12c3-1.5 5-1.5 6 0-1 1.5-3 1.5-6 0zm12 0c1-1.5 3-1.5 6 0-3 1.5-5 1.5-6 0z" fill="currentColor"/></svg><i></i></div>
+   <p class="bv-note"></p>
+  </div>
+ </div>
+</div>
 <script src="js/main.js" defer></script>
  <script data-goatcounter="https://sama-3tef.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
