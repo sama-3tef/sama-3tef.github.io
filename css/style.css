@@ -351,3 +351,36 @@ body.no-scroll{overflow:hidden}
 .bv-text{text-align:center}
 .bv-note{margin-inline:auto;max-width:38ch}
 }
+
+/* ===== v8: Arabic version (nav toggle + Arabic-mode text handling) =====
+   Only the button and Arabic text are added. Blocks, colours, sizes and photo
+   positions are untouched; in Arabic mode text follows the language. */
+.lang-btn{font:inherit;font-size:.8rem;line-height:1;color:var(--accent);background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:.55rem .8rem;cursor:pointer;flex:none;white-space:nowrap;transition:transform .3s,box-shadow .3s}
+.lang-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+@media(max-width:420px){.lang-btn{font-size:.72rem;padding:.45rem .6rem}}
+/* connected Arabic script must not be letter-spaced */
+html[lang=ar] .label,html[lang=ar] .pill,html[lang=ar] dt{letter-spacing:0;text-transform:none}
+html[lang=ar] .label{font-size:.8rem}
+/* text alignment only: every block stays where it is */
+html[lang=ar] .links{flex-direction:row-reverse}
+html[lang=ar] .hero-text{text-align:center}
+html[lang=ar] .name{align-items:center}
+html[lang=ar] .swoosh{margin-inline:auto}
+html[lang=ar] .cta,html[lang=ar] .hero-social{justify-content:center}
+html[lang=ar] .lead{margin-inline:auto}
+html[lang=ar] .about>div:nth-child(2){text-align:right}
+html[lang=ar] .facts div{text-align:right}
+html[lang=ar] .social{flex-direction:row-reverse;text-align:right}
+html[lang=ar] .social small{direction:ltr}
+html[lang=ar] .foot p{text-align:right}
+html[lang=ar] .foot-links{flex-direction:row}
+html[lang=ar] .credit{justify-content:flex-end}
+
+/* ===== Arabic webfonts, self-hosted (only downloaded when Arabic is on) =====
+   Each face is limited to Arabic codepoints, so Latin words (sama.3tef,
+   Instagram, the handles) keep their existing fonts. */
+@font-face{font-family:'El Messiri';src:url(../fonts/el-messiri-arabic.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap;
+unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+
+/* which Arabic family the page uses */
+html[lang=ar]{--head:'El Messiri',Georgia,serif;--body:'El Messiri',system-ui,sans-serif;--script:'El Messiri',Georgia,serif}
