@@ -94,6 +94,7 @@ var ARIA={
  'Sama on Instagram':'سما على إنستجرام',
  'Sama on GitHub':'سما على جيت هاب',
  'Sama on YouTube':'سما على يوتيوب',
+ 'Sama on TikTok':'سما على تيك توك',
  "Alaa's website":'موقع علاء',
  'Alaa on GitHub':'علاء على جيت هاب',
  'Alaa on TikTok':'علاء على تيك توك',
