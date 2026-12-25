@@ -487,6 +487,12 @@ dd{margin:0;font-size:.98rem;line-height:1.5}
 .future-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lift)}
 .future-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:13px}
 .future-card figcaption{text-align:center;font-family:var(--head);font-style:italic;font-size:1rem;color:var(--ink-soft);padding:.6rem .3rem .3rem}
+#future{position:relative}
+.sticker-future{--w:clamp(78px,8%,98px);width:var(--w);height:auto;aspect-ratio:auto;object-fit:contain;
+  right:2%;top:-.3rem;left:auto;bottom:auto}
+@media(max-width:959px){
+  .sticker-future{--w:clamp(56px,15%,72px);width:var(--w);right:3px;top:-.2rem}
+}
 
 /* 14 — connect */
 .socials{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));max-width:1000px;margin-inline:auto}
@@ -624,17 +630,16 @@ body.no-scroll{overflow:hidden}
 .sticker{position:absolute;pointer-events:none;z-index:4;height:auto;
   filter:drop-shadow(0 10px 16px rgba(59,42,64,.18))}
 [data-theme=dark] .sticker{filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
-.sticker-lean{--w:clamp(80px,21%,118px);width:var(--w);left:-15%;bottom:-3%}
+.sticker-lean{--w:clamp(80px,21%,118px);width:var(--w);height:auto;aspect-ratio:auto;object-fit:contain;left:-15%;bottom:-3%}
 .about .frame .sticker-about{--w:clamp(112px,40%,140px);width:var(--w);height:auto;aspect-ratio:auto;object-fit:contain;border-radius:0;left:auto;right:-10%;top:auto;bottom:-4%;z-index:3}
 #books{position:relative}
-.sticker-book{--w:clamp(76px,8%,92px);width:var(--w);right:2.5%;top:0;left:auto;bottom:auto}
-/* phones and one-column tablets: the hero girls would land on the social icons
-   or the club tag, so only the girl by the About photo stays, tucked inside the
-   photo's bottom corner */
+.sticker-book{--w:clamp(76px,8%,92px);width:var(--w);height:auto;aspect-ratio:auto;object-fit:contain;right:2.5%;top:0;left:auto;bottom:auto}
+/* phones and one-column tablets: the same three stickers, scaled down and
+   tucked into a corner so they never sit on her face or the social icons row */
 @media(max-width:959px){
-  .sticker-lean{display:none}
-  .sticker-book{display:none}
-  .about .frame .sticker-about{--w:clamp(92px,26%,112px);right:2%;bottom:2%}
+  .sticker-lean{--w:clamp(58px,16%,78px);width:var(--w);left:-9px;bottom:3%}
+  .sticker-book{--w:clamp(54px,12%,68px);width:var(--w);right:1%;top:-.35rem}
+  .about .frame .sticker-about{--w:clamp(82px,24%,102px);right:2%;bottom:2%}
 }
 
 /* Arabic mode: text direction and a self-hosted Arabic face (loaded only when on) */
@@ -674,8 +679,32 @@ html[lang=ar] .polaroid figcaption{font-family:var(--head);font-size:1.15rem}
 .books-shelf .book-open img{border-radius:14px}
 .books-shelf .book-card:hover{transform:translateY(-8px);box-shadow:0 22px 40px rgba(200,140,175,.30)}
 .books-shelf .sticker{position:absolute;height:auto;z-index:5}
-.books-shelf .sticker-read{width:clamp(104px,13%,146px);left:2.5%;bottom:26px}
-.books-shelf .sticker-stack{width:clamp(80px,9%,108px);right:1.5%;top:-14px}
+.books-shelf .sticker-read{width:clamp(104px,13%,146px);height:auto;aspect-ratio:auto;object-fit:contain;left:2.5%;bottom:26px}
+.books-shelf .sticker-stack{width:clamp(80px,9%,108px);height:auto;aspect-ratio:auto;object-fit:contain;right:1.5%;top:-14px}
 @media(max-width:560px){
  .books-shelf .sticker-read{width:clamp(72px,19%,92px);left:2%;bottom:30px}
  .books-shelf .sticker-stack{width:clamp(62px,16%,80px);right:0;top:-14px}}
+
+/* 12b — a little Korea / BTS block */
+#korea{position:relative}
+.korea{position:relative;max-width:470px;margin-inline:auto;text-align:center;
+  display:grid;gap:.28rem;justify-items:center;border-radius:30px;
+  padding:clamp(1.5rem,3.4vw,2rem) clamp(1.2rem,4vw,1.8rem) clamp(1.7rem,4vw,2.2rem)}
+.korea .label{margin-bottom:.12rem}
+.korea-kr{font-family:'Gowun Dodum','Jost',sans-serif;font-size:clamp(1.2rem,2.5vw,1.45rem);
+  color:var(--accent-ink);line-height:1.5}
+.korea-gloss{font-family:var(--head);font-style:italic;font-size:1rem;color:var(--ink-soft)}
+.korea-copy{color:var(--ink-soft);font-size:.95rem;max-width:30ch;margin-top:.4rem}
+.korea-seven{width:min(100%,326px);height:auto;margin-top:.5rem;
+  filter:drop-shadow(0 12px 20px rgba(122,86,124,.16))}
+.k-blossom{width:clamp(44px,6vw,58px);left:-12px;top:-18px;transform:rotate(-8deg)}
+.k-heart{width:clamp(24px,3.2vw,32px);right:8px;top:-12px;transform:rotate(9deg)}
+.k-hanbok{width:clamp(58px,7.6vw,76px);right:-14px;bottom:-16px}
+@media(max-width:719px){
+  .korea{max-width:100%;padding:1.45rem 1.05rem 1.5rem;border-radius:24px}
+  .k-blossom{width:40px;left:-7px;top:-13px}
+  .k-heart{width:24px;right:5px;top:-9px}
+  .k-hanbok{width:56px;right:-7px;bottom:-8px}
+  .korea-kr{font-size:1.18rem}
+  .korea-seven{width:min(100%,290px)}
+}
