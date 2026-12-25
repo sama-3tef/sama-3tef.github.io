@@ -33,7 +33,7 @@
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   els.forEach(function(el){io.observe(el)});
   var po=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('off',!e.isIntersecting)})},{rootMargin:'120px'});
-  d.querySelectorAll('.hero,.ribbon,#about,#moments,#football,#books,#future,#connect,.footer').forEach(function(el){po.observe(el)});
+  d.querySelectorAll('.hero,.ribbon,#about,#moments,#football,#books,#korea,#future,#connect,.footer').forEach(function(el){po.observe(el)});
  }else els.forEach(function(el){el.classList.add('in')});
  /* ---- Highlight the section you are reading in the nav ---- */
  (function(){
