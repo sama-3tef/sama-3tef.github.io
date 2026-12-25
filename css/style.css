@@ -708,3 +708,22 @@ html[lang=ar] .polaroid figcaption{font-family:var(--head);font-size:1.15rem}
   .korea-kr{font-size:1.18rem}
   .korea-seven{width:min(100%,290px)}
 }
+
+/* --- small tweak: drawing to the side, a cute doodle beside the words --- */
+.korea-cute{width:38px;height:38px;margin:.32rem 0 .1rem;opacity:.95;
+  filter:drop-shadow(0 6px 10px rgba(122,86,124,.12))}
+.korea-text{display:grid;gap:.24rem;justify-items:center}
+@media(min-width:720px){
+  .korea{max-width:780px;grid-template-columns:minmax(0,1fr) minmax(0,332px);
+    align-items:center;column-gap:clamp(1.2rem,3.2vw,2.4rem);
+    justify-items:start;text-align:left;
+    padding:clamp(1.7rem,3.2vw,2.1rem) clamp(1.5rem,3vw,2.1rem)}
+  .korea-text{justify-items:start;justify-self:start}
+  .korea .label{margin-bottom:.06rem}
+  .korea-seven{width:min(100%,332px);margin-top:0;justify-self:center;transform:rotate(-2deg)}
+  .korea-cute{width:44px;height:44px;margin:.34rem 0 .16rem}
+  .k-blossom{left:-24px;top:-26px}
+}
+@media(max-width:719px){
+  .korea-cute{width:34px;height:34px}
+}
