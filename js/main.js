@@ -12,12 +12,15 @@
    var r=tb.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,rad=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
    d.startViewTransition(apply).ready.then(function(){root.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+rad+'px at '+x+'px '+y+'px)']},{duration:700,easing:'ease-in-out',pseudoElement:'::view-transition-new(root)'})}).catch(function(){})
   }else apply()});
- /* ---- Mobile menu ---- */
- var b=$('#burger'),m=$('#menu');
- function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false')}
- b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
- m.addEventListener('click',function(e){if(e.target.tagName==='A')close()});
+ /* ---- Mobile menu (sheet + scrim, body scroll locked while open) ---- */
+ var b=$('#burger'),m=$('#menu'),scrim=$('.scrim');
+ function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');d.body.classList.remove('menu-open');if(scrim)scrim.hidden=true}
+ function open(){m.classList.add('open');b.setAttribute('aria-expanded','true');d.body.classList.add('menu-open');if(scrim)scrim.hidden=false}
+ b.addEventListener('click',function(){m.classList.contains('open')?close():open()});
+ m.addEventListener('click',function(e){if(e.target.closest('a'))close()});
+ if(scrim)scrim.addEventListener('click',close);
  d.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+ addEventListener('resize',function(){if(innerWidth>860)close()},{passive:true});
  /* ---- Progress bar + back to top (one passive, rAF-throttled listener) ---- */
  var bar=$('#bar'),top=$('#top-btn'),tick=false;
  function upd(){var h=root.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')';top.hidden=scrollY<600;tick=false}
@@ -30,8 +33,23 @@
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   els.forEach(function(el){io.observe(el)});
   var po=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('off',!e.isIntersecting)})},{rootMargin:'120px'});
-  d.querySelectorAll('.hero,.ribbon,#about,#moments,#football,#connect,.footer').forEach(function(el){po.observe(el)});
+  d.querySelectorAll('.hero,.ribbon,#about,#moments,#football,#books,#future,#connect,.footer').forEach(function(el){po.observe(el)});
  }else els.forEach(function(el){el.classList.add('in')});
+ /* ---- Highlight the section you are reading in the nav ---- */
+ (function(){
+  var links=[].slice.call(d.querySelectorAll('#menu a[href^="#"]'));
+  var secs=links.map(function(a){return d.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  if(!secs.length||!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){
+   es.forEach(function(e){
+    if(!e.isIntersecting)return;
+    links.forEach(function(a){a.removeAttribute('aria-current')});
+    var a=links[secs.indexOf(e.target)];
+    if(a)a.setAttribute('aria-current','true');
+   });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){io.observe(s)});
+ })();
  /* ---- Split name into letters ---- */
  var n=0;
  d.querySelectorAll('[data-split]').forEach(function(el){
