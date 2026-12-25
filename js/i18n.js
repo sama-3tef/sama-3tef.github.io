@@ -76,6 +76,8 @@ var T={
  'Designed & developed by':'تصميم وتطوير',
  'Alaa Atef Elesily':'علاء عاطف العسيلي',
  '✦ Effects: On':'✦ التأثيرات: شغّالة',
+ 'Scroll':'انزلي',
+ 'Skip to content':'روحي للمحتوى',
  '✦ Effects: Off':'✦ التأثيرات: مقفولة'
 };
 
@@ -149,7 +151,7 @@ function apply(ar){
   el.setAttribute('aria-label',isAr&&ARIA[en]?ARIA[en]:en);
  });
 
- d.querySelectorAll('p,h1,h2,h3,dt,dd,figcaption,li,.pill,.label,.loc,.social span,.credit,.foot-links,.book-meta,.bv-text').forEach(function(el){
+ d.querySelectorAll('p,h1,h2,h3,dt,dd,figcaption,li,.pill,.label,.loc,.social span,.credit,.foot-links,.book-meta,.bv-text,.scroll-cue,.skip').forEach(function(el){
   if(el.closest('.name'))return; /* the big name stays exactly as it is */
   if(isAr)el.setAttribute('dir','rtl');else el.removeAttribute('dir');
  });
